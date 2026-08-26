@@ -1,0 +1,20 @@
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Backend build & logs
+depotakipbackend/target/
+depotakipbackend/.mvn/wrapper/maven-wrapper.jar
+depotakipbackend/HELP.md
+
+# Frontend build & dependencies
+depotakip-frontend/node_modules/
+depotakip-frontend/dist/
+depotakip-frontend/dist-ssr/
+depotakip-frontend/*.local
+depotakip-frontend/.env
+depotakip-frontend/.env.*
+!depotakip-frontend/.env.example
